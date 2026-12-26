@@ -26,7 +26,7 @@ Hoje só a dimensão Justiça está operacionalizada (guia, Status das dimensõe
 - Quem produz e quem verifica são agentes separados, em sessões diferentes.
 - Quem pré-preenche o relatório não aponta as lacunas dele.
 - Todo texto de agente é validado pela equipe ou pelo NIAR.
-- Com duas avaliadoras, quem valida o rascunho pré-preenchido não valida a verificação.
+- Com duas pessoas do NIAR no ciclo, uma valida o rascunho pré-preenchido e a outra valida a verificação.
 
 O fluxo de trabalho entre os papéis:
 
@@ -57,7 +57,7 @@ flowchart LR
     N3 --> N4 --> C1
 ```
 
-Com duas avaliadoras, a que valida o rascunho não valida a verificação (ciclo, Papéis).
+Com duas pessoas do NIAR no ciclo, uma valida o rascunho e a outra valida a verificação (ciclo, Papéis).
 
 Exemplo: a identificação do DANT traz uma "Nota de independência". Marisa é coautora de uma fonte e pré-preencheu o rascunho, então a validação da verificação fica com Helen.
 
@@ -287,5 +287,5 @@ Os documentos do FIAR ainda não tratam destes pontos. Até a regra existir, a a
 
 - **Pré-preenchimento pela sala segura.** prompts_avaliacao.md só tem prompt para o pré-preenchimento sem sala segura (Prompt 1b). Não há instrução de como o rascunho da sala segura chega ao pedido à equipe.
 - **Quem registra o 1.0.0 em artefatos/.** O NIAR não edita artefatos da equipe (ciclo, Papéis), e a equipe devolve o relatório assinado por e-mail. Não está definido quem faz o commit em artefatos/fairness_reports/.
-- **Independência com uma avaliadora só.** A regra trata de duas avaliadoras (ciclo, Papéis). Com uma só, a independência depende das sessões separadas do agente.
+- **Independência com uma pessoa só.** A regra trata de duas pessoas (ciclo, Papéis). Com uma só, a independência depende das sessões separadas do agente.
 - **Tag nova no meio do ciclo.** A Vigência trata a passagem para a v2.0 (guia, Controle de atualização). Não diz o que fazer quando sai uma v2.0.x com o ciclo em andamento.
